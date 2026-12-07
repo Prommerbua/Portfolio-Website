@@ -1,11 +1,11 @@
 import kotl from '../Assets/Images/kotl_banner.png'
 import destruction from '../Assets/Images/Voronoi/destruction.gif'
 import gamejam from '../Assets/Images/gamejam.gif'
-import idleSlayerBot from '../Assets/Images/IdleSlayerBot/card.png'
+import loopBlade from '../Assets/Images/LoopBlade/card.png'
 import { Kotl } from '../Pages/Projects/Kotl'
 import { Voronoi } from '../Pages/Projects/Voronoi';
 import { Gamejam } from '../Pages/Projects/Gamejam';
-import { IdleSlayerBot } from '../Pages/Projects/IdleSlayerBot';
+import { LoopBlade } from '../Pages/Projects/LoopBlade';
 
 
 export interface Project {
@@ -27,11 +27,11 @@ export enum Tags {
 
 export const projects: Project[] = [
     {
-        name: 'Idle Slayer Bot',
-        description: 'A bot that plays the game Idle Slayer for you, by reading the screen. Free download for Windows and Linux.',
-        url: 'idle-slayer-bot',
-        image: idleSlayerBot,
-        element: <IdleSlayerBot />,
+        name: 'Loop Blade',
+        description: 'Loop Blade plays the game Idle Slayer for you, by reading the screen. Free download for Windows and Linux.',
+        url: 'loop-blade',
+        image: loopBlade,
+        element: <LoopBlade />,
         tags: [Tags.Python, Tags.Tools]
     },
     {

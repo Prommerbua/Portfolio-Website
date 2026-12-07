@@ -149,8 +149,8 @@
         border-radius: 10px;
     }
 }
-// Idle Slayer Bot: the banner is a picture with its own title, so it's shown whole instead of behind an <h1>.
-.isb-banner {
+// Loop Blade: the banner is a picture with its own title, so it's shown whole instead of behind an <h1>.
+.lb-banner {
     width: 100%;
     background-color: #1E1E2E;
     display: flex;
@@ -162,17 +162,17 @@
     }
 }
 
-.isb-download {
+.lb-download {
     padding: 1.5em;
     border-radius: 10px;
     box-shadow: 0 0 10px rgba(159, 83, 240, 0.4);
     background-color: rgb(0, 0, 0, 0.3);
 
-    .isb-version {
+    .lb-version {
         color: #CDD6F4;
     }
 
-    .isb-button {
+    .lb-button {
         display: inline-flex;
         align-items: center;
         gap: 0.5em;
@@ -188,14 +188,14 @@
         }
     }
 
-    .isb-note {
+    .lb-note {
         margin-top: 1em;
         font-size: 0.9em;
         opacity: 0.85;
     }
 }
 
-.isb-screenshot {
+.lb-screenshot {
     width: 100%;
     border-radius: 10px;
     box-shadow: 0 0 10px rgba(159, 83, 240, 0.4);

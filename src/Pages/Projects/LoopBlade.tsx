@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react'
 import { Button, Col, Container, Row } from 'react-bootstrap'
 import { FaDownload, FaGithub, FaLinux, FaWindows } from 'react-icons/fa'
-import banner from '../../Assets/Images/IdleSlayerBot/banner.png'
-import dashboard from '../../Assets/Images/IdleSlayerBot/dashboard.png'
+import banner from '../../Assets/Images/LoopBlade/banner.png'
+import dashboard from '../../Assets/Images/LoopBlade/dashboard.png'
 
-const REPO = 'Prommerbua/idle-slayer-bot'
+const REPO = 'Prommerbua/loop-blade'
 const RELEASES = `https://github.com/${REPO}/releases/latest`
 
 interface Asset {
@@ -36,7 +36,7 @@ const useLatestRelease = () => {
 const asset = (release: Release | null, suffix: string) =>
     release?.assets.find(a => a.name.endsWith(suffix))?.browser_download_url
 
-export const IdleSlayerBot = () => {
+export const LoopBlade = () => {
     const { release, failed } = useLatestRelease()
     const windows = asset(release, '-windows-x64.zip')
     const linux = asset(release, '-linux-x64.tar.gz')
@@ -52,15 +52,15 @@ export const IdleSlayerBot = () => {
 
     return (
         <>
-            <div className='isb-banner'>
-                <img src={banner} alt='Idle Slayer Bot: plays Idle Slayer for you, by reading the screen. Windows and Linux.' />
+            <div className='lb-banner'>
+                <img src={banner} alt='Loop Blade: plays Idle Slayer for you, by reading the screen. Windows and Linux.' />
             </div>
             <Container className='d-flex flex-column mt-5' style={{ gap: '2em' }}>
                 <Row className='justify-content-between' style={{ rowGap: '2em' }}>
                     <Col md={6}>
                         <h3>About</h3>
                         <p>
-                            Idle Slayer Bot plays the Steam game <a href='https://store.steampowered.com/app/1353300/Idle_Slayer/'>Idle Slayer</a> for
+                            Loop Blade plays the Steam game <a href='https://store.steampowered.com/app/1353300/Idle_Slayer/'>Idle Slayer</a> for
                             you. It only looks at the game window and presses keys, the same way you would: it never touches the
                             game's memory, files or saves, and it never spends jewels.
                         </p>
@@ -71,20 +71,20 @@ export const IdleSlayerBot = () => {
                         </p>
                     </Col>
                     <Col md={5}>
-                        <div className='isb-download'>
+                        <div className='lb-download'>
                             <h3>Download</h3>
-                            {release && <p className='isb-version'>Latest version: <strong>{release.tag_name}</strong> ({new Date(release.published_at).toLocaleDateString()})</p>}
-                            {!release && !failed && <p className='isb-version'>Looking up the latest version…</p>}
+                            {release && <p className='lb-version'>Latest version: <strong>{release.tag_name}</strong> ({new Date(release.published_at).toLocaleDateString()})</p>}
+                            {!release && !failed && <p className='lb-version'>Looking up the latest version…</p>}
                             <div className='d-flex flex-wrap' style={{ gap: '0.75em' }}>
-                                <Button href={windows ?? RELEASES} className='isb-button' size='lg'>
+                                <Button href={windows ?? RELEASES} className='lb-button' size='lg'>
                                     <FaWindows /> Windows
                                 </Button>
-                                <Button href={linux ?? RELEASES} className='isb-button' size='lg' variant='outline-light'>
+                                <Button href={linux ?? RELEASES} className='lb-button' size='lg' variant='outline-light'>
                                     <FaLinux /> Linux
                                 </Button>
                             </div>
-                            <p className='isb-note'>
-                                <FaDownload /> Unzip the folder and start <code>IdleSlayerBot.exe</code>. Windows may warn about an
+                            <p className='lb-note'>
+                                <FaDownload /> Unzip the folder and start <code>LoopBlade.exe</code>. Windows may warn about an
                                 unknown publisher the first time: choose <em>More info</em>, then <em>Run anyway</em>.
                             </p>
                             <p className='mb-0'>
@@ -95,7 +95,7 @@ export const IdleSlayerBot = () => {
                 </Row>
                 <Row>
                     <Col>
-                        <img className='isb-screenshot' src={dashboard} alt="The Idle Slayer Bot window while the bot plays: this run's purchases, the activity feed and the minions on their missions" />
+                        <img className='lb-screenshot' src={dashboard} alt="The Loop Blade window while the bot plays: this run's purchases, the activity feed and the minions on their missions" />
                     </Col>
                 </Row>
                 <Row className='mb-5' style={{ rowGap: '1.5em' }}>

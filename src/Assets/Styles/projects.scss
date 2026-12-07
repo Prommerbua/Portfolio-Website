@@ -149,3 +149,54 @@
         border-radius: 10px;
     }
 }
+// Idle Slayer Bot: the banner is a picture with its own title, so it's shown whole instead of behind an <h1>.
+.isb-banner {
+    width: 100%;
+    background-color: #1E1E2E;
+    display: flex;
+    justify-content: center;
+
+    img {
+        width: 100%;
+        max-width: 1280px;
+    }
+}
+
+.isb-download {
+    padding: 1.5em;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(159, 83, 240, 0.4);
+    background-color: rgb(0, 0, 0, 0.3);
+
+    .isb-version {
+        color: #CDD6F4;
+    }
+
+    .isb-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5em;
+    }
+
+    .btn-primary {
+        background-color: #8B5CF6;
+        border-color: #8B5CF6;
+
+        &:hover {
+            background-color: #7C3AED;
+            border-color: #7C3AED;
+        }
+    }
+
+    .isb-note {
+        margin-top: 1em;
+        font-size: 0.9em;
+        opacity: 0.85;
+    }
+}
+
+.isb-screenshot {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(159, 83, 240, 0.4);
+}

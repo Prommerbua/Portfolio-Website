@@ -1,16 +1,16 @@
 name: build and deploy to prommerbua.github.io Repo
 
 on:
-  pull_request:
+  push:
     branches:
-    - main
+    - master
   workflow_dispatch:
     
 jobs:
   buildAndRun:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@master
+      - uses: actions/checkout@v4
       - name: yarn install and build
         run: |
           yarn
